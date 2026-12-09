@@ -1,44 +1,43 @@
-# 👋 Hello! I'm toridas83
+# 김우진입니다.
 
-### 🎓 Education & Background
-- 🏫 **Prospective Graduate at HanShin University**
-- 🎓 Major in **Software**, Minor in **Artificial Intelligence**
-- 🚀 Dedicated to building **inclusive technology** and exploring the vast field of **AI** to solve real-world problems.
-
-### 💻 Current Focus
-- 🔭 I’m currently working on a **barrier-free math-solving web service** for users with physical disabilities, focusing on **voice-to-LaTeX** and accessible UI.
-- 🌱 I’m currently learning **Computer Vision** and **NLP**, alongside various Deep Learning methodologies.
-- 🤔 I’m looking for help with **minimizing hallucinations in Generative AI models**.
-- 💬 Ask me about **anything related to AI**!
-- 📫 How to reach me: wjkim0803@gmail.com
+- **소속:** 한신대학교 학부 4학년 졸업예정 (주전공: 소프트웨어 / 부전공: 인공지능) | 한신대학교 AISW학과 대학원, AMI Lab 소속
+- **연구 분야:** 컴퓨터 비전(Computer Vision), 패턴 인식(Pattern Recognition)
+- **연락처:** toridas@hs.ac.kr
 
 ---
 
-### 🛠 Tech Stack
+### 기술 스택
 
-**Expertise & Core Skills**
+**AI & Deep Learning**
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+</p>
+
+**Computer Vision & Data Engineering**
+<p>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square&logo=matplotlib&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
 </p>
 
-**Experienced With**
+**Languages & Web/System**
 <p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 </p>
-
 ---
 
 ### 📈 GitHub Activities
