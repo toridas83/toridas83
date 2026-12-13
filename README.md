@@ -1,7 +1,7 @@
 # 김우진입니다.
 
 - **소속:** 한신대학교 학부 4학년 졸업예정 (주전공: 소프트웨어 / 부전공: 인공지능) | 한신대학교 AISW학과 대학원, AMI Lab 소속
-- **연구 분야:** 컴퓨터 비전(Computer Vision), 패턴 인식(Pattern Recognition)
+- **연구 분야:** 컴퓨터 비전(Computer Vision), 자연어 처리(Natural Language Processing), 패턴 인식(Pattern Recognition)
 - **연락처:** toridas@hs.ac.kr
 
 ---
